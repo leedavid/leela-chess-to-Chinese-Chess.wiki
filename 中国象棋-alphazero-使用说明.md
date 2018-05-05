@@ -1,5 +1,4 @@
-LCCzero 程序使用说明 
-QQ 讨论群号：779375937，网站：http://www.lcchess.com
+# ### **程序使用说明 **
 
 1.	下载软件后，解压，如果目录内有设置文件，settings.json，则要删除掉。
 2.	安装visual studio 2017 运行库，下载地址：https://github.com/leedavid/leela-chess-to-Chinese-Chess/releases/download/v0.71/VC_redist.x64.rar
@@ -37,5 +36,8 @@ d.	检查引擎目录下没有 weigths.txt文件，如果没有，可到群里�
 e.	界面在训练时，需要调用相应的权利文件，请见上述的 networks目录的说明 
 因为引擎使用CUDA指令，所以使用GPU显卡运行时，最好要安装最新的显卡驱动。N卡驱动下载地址：https://www.geforce.cn/drivers 
 f.	
+
+
+QQ 讨论群号：779375937，网站：http://www.lcchess.com
 
 
