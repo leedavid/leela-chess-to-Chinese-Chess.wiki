@@ -35,7 +35,8 @@ c.	因为引擎使用了 SSE4.2指令，太旧的CPU可能也不支持
 d.	检查引擎目录下没有 weigths.txt文件，如果没有，可到群里下载
 e.	界面在训练时，需要调用相应的权利文件，请见上述的 networks目录的说明 
 因为引擎使用CUDA指令，所以使用GPU显卡运行时，最好要安装最新的显卡驱动。N卡驱动下载地址：https://www.geforce.cn/drivers 
-f.	
+3.   核显和独显，不算多个显卡吧？ 
+是的 	
 
 
 QQ 讨论群号：779375937，网站：http://www.lcchess.com
