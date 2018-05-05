@@ -1,4 +1,4 @@
-# ### **程序使用说明 **
+# 程序使用说明
 
 1.	下载软件后，解压，如果目录内有设置文件，settings.json，则要删除掉。
 2.	安装visual studio 2017 运行库，下载地址：https://github.com/leedavid/leela-chess-to-Chinese-Chess/releases/download/v0.71/VC_redist.x64.rar
