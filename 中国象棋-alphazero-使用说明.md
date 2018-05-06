@@ -4,18 +4,25 @@
 2.	安装visual studio 2017 运行库，下载地址：https://github.com/leedavid/leela-chess-to-Chinese-Chess/releases/download/v0.71/VC_redist.x64.rar
 3.	点击 mainClient.exe 训练程序
 4.	根据提示输入
+
 Enter username:  
+
 用户名（请输入英文用户）
+
 Enter password:   
+
 口令 也是英文
 
 Enter train num per time befor upload:  
+
 一般输入数字 5， 表示训练5局才上传到服务器
 
 Use GpU？1 use or 0 not use : 
+
 如果有支持CUDA运算的显卡，就输入1，如果显卡比较老，就输入 0
 
 How many Gpu do u want to use:
+
 如果你想用几块显卡一起运算，就输入数字几，只有一块显卡，就输入1
 
 
