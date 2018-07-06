@@ -1,3 +1,6 @@
+http://lcc.ya.cn
+http://www.ggzero.cn
+
 # 程序使用说明
 
 1.	下载软件后，解压，如果目录内有设置文件，settings.json，则要删除掉。
