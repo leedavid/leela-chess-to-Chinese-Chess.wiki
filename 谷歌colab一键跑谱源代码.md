@@ -6,3 +6,4 @@ clear_output()
 
 !./ggzero_linux --user '佳佳象棋' --password '123456' >/dev/null
 
+# 共四行代码，复制粘贴到 colab 笔记本就可以跑谱训练
