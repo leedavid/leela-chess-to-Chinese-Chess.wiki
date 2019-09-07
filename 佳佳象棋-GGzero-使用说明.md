@@ -1,4 +1,3 @@
-http://lcc.ya.cn
 http://www.ggzero.cn
 
 # 程序使用说明
